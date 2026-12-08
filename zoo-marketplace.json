@@ -1,6 +1,7 @@
 {
   "name": "zoo",
   "owner": "zoo-downloader",
+  "homepage": "https://zoosewu.github.io/zoo-downloader-marketplace/",
   "modules": [
     {
       "id": "k2s",

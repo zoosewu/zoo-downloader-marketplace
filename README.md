@@ -7,6 +7,10 @@ from this repository's default branch, so a
 module change pushed to `main` reaches every user (who checks for module updates) without an
 app release.
 
+Page: https://zoosewu.github.io/zoo-downloader-marketplace/ (`docs/index.html`, made from Zoo
+Downloader's [page template](https://github.com/zoosewu/zoo-downloader/blob/main/site/README.md);
+GitHub Pages from `main` `/docs`). It reads `zoo-marketplace.json`, so new modules need no change there.
+
 ## Layout
 
 - `zoo-marketplace.json`: the catalog. `version`, `apiVersion` and `sha256` are generated
