@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "exchanges": [
+    {
+      "method": "POST",
+      "url": "https://share.weiyun.com/webapp/json/weiyunShareNoLogin/WeiyunSharePartDownload?g_tk=5381",
+      "status": 200,
+      "headers": [
+        [
+          "content-type",
+          "application/json; charset=UTF-8"
+        ]
+      ],
+      "body": "{\"data\":{\"rsp_header\":{\"cmd\":12023,\"cmdName\":\"WeiyunSharePartDownload\",\"uin\":10000,\"zip_flag\":0,\"seq\":1,\"type\":1,\"retcode\":0,\"retmsg\":\"(0)成功\",\"encrypt\":0},\"rsp_body\":{\"RspMsg_body\":{\"download_url\":\"http://njc-download.weiyun.com/ftn_handler/23913c5d2795f2f95d6c20d3ca82094a06024d9face731bf989836aa0aed8336/PC.gif?fname=PC.gif&from=30013&version=3.3.3.0\",\"https_download_url\":\"https://njc-download.weiyun.com/ftn_handler/23913c5d2795f2f95d6c20d3ca82094a06024d9face731bf989836aa0aed8336/PC.gif?fname=PC.gif&from=30013&version=3.3.3.0\",\"cookie_name\":\"FTN5K\",\"cookie_value\":\"70371569\",\"file_size\":414357637}}}}"
+    }
+  ]
+}

@@ -34,6 +34,14 @@
       "source": "mega",
       "description": "MEGA (mega.nz)",
       "sha256": "fd23ba8aca6719cb3e9e248ba7ad2600afcd71625960ea39d04c2e6bc2964c2c"
+    },
+    {
+      "id": "weiyun",
+      "version": "1.0.0",
+      "apiVersion": 3,
+      "source": "weiyun",
+      "description": "腾讯微云 (share.weiyun.com share links)",
+      "sha256": "b27b68d97a3e88dd9fcb1e395e6b0505f78f4f724adba44853a67780d805f9a1"
     }
   ]
 }

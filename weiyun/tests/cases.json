@@ -1,0 +1,104 @@
+[
+  {
+    "name": "folder-list",
+    "url": "https://share.weiyun.com/sMnTwbmO?pwd=u36vt8",
+    "list": true,
+    "expect": {
+      "count": 1,
+      "files": [
+        "赚钱吧/PC.gif"
+      ]
+    }
+  },
+  {
+    "name": "folder-of-one-file",
+    "url": "https://share.weiyun.com/sMnTwbmO?pwd=u36vt8",
+    "expect": {
+      "url": "https://*.weiyun.com/ftn_handler/*",
+      "filename": "PC.gif"
+    }
+  },
+  {
+    "name": "folder-file",
+    "url": "https://share.weiyun.com/sMnTwbmO?pwd=u36vt8#file=19000000-0000-0000-0000-00f0bfbf69b2&dir=0000000000001900020000f07f42eb7a&name=PC.gif",
+    "expect": {
+      "url": "https://*.weiyun.com/ftn_handler/*",
+      "filename": "PC.gif"
+    }
+  },
+  {
+    "name": "folder-file-list",
+    "url": "https://share.weiyun.com/sMnTwbmO?pwd=u36vt8#file=19000000-0000-0000-0000-00f0bfbf69b2&dir=0000000000001900020000f07f42eb7a&name=PC.gif",
+    "list": true,
+    "expect": {
+      "count": 1,
+      "files": [
+        "PC.gif"
+      ]
+    }
+  },
+  {
+    "name": "http",
+    "url": "http://share.weiyun.com/sMnTwbmO?pwd=u36vt8",
+    "expect": {
+      "url": "https://*.weiyun.com/ftn_handler/*",
+      "filename": "PC.gif"
+    }
+  },
+  {
+    "name": "no-password",
+    "url": "https://share.weiyun.com/sMnTwbmO",
+    "expect": {
+      "url": "https://*.weiyun.com/ftn_handler/*",
+      "filename": "PC.gif"
+    }
+  },
+  {
+    "name": "no-password-list",
+    "url": "https://share.weiyun.com/sMnTwbmO",
+    "list": true,
+    "expect": {
+      "count": 1,
+      "files": [
+        "赚钱吧/PC.gif"
+      ]
+    }
+  },
+  {
+    "name": "no-password-file",
+    "url": "https://share.weiyun.com/sMnTwbmO#file=19000000-0000-0000-0000-00f0bfbf69b2&dir=0000000000001900020000f07f42eb7a&name=PC.gif",
+    "expect": {
+      "url": "https://*.weiyun.com/ftn_handler/*",
+      "filename": "PC.gif"
+    }
+  },
+  {
+    "name": "wrong-then-right",
+    "url": "https://share.weiyun.com/sMnTwbmO?pwd=zzzzzz",
+    "expect": {
+      "url": "https://*.weiyun.com/ftn_handler/*",
+      "filename": "PC.gif"
+    }
+  },
+  {
+    "name": "no-password-declined",
+    "url": "https://share.weiyun.com/sMnTwbmO",
+    "expect": {
+      "error": "needs its password"
+    }
+  },
+  {
+    "name": "file-gone",
+    "url": "https://share.weiyun.com/sMnTwbmO?pwd=u36vt8#file=19000000-0000-0000-0000-00f0bfbf69b3&dir=0000000000001900020000f07f42eb7a&name=PC.gif",
+    "expect": {
+      "error": "no longer in the share"
+    }
+  },
+  {
+    "name": "deleted",
+    "url": "https://share.weiyun.com/zzzzzzzz",
+    "expect": {
+      "error": "deleted or never existed"
+    }
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "$schema": "./types/manifest.schema.json",
+  "apiVersion": 3,
+  "id": "weiyun",
+  "name": "腾讯微云",
+  "version": "1.0.0",
+  "description": "Downloads files shared on Tencent Weiyun (share.weiyun.com/...), single files or whole folders, without an account; asks for the password when the link has none.",
+  "urlPatterns": ["https://share.weiyun.com/*", "http://share.weiyun.com/*"],
+  "urlRegex": "^https?://share\\.weiyun\\.com/[0-9A-Za-z]{6,}/?([?#]|$)",
+  "autoStart": true,
+  "permissions": {
+    "network": {
+      "allowDomains": ["share.weiyun.com"]
+    }
+  }
+}
